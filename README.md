@@ -80,3 +80,8 @@ Translations
 * [Turkish](https://github.com/sqlmapproject/sqlmap/blob/master/doc/translations/README-tr-TR.md)
 * [Ukrainian](https://github.com/sqlmapproject/sqlmap/blob/master/doc/translations/README-uk-UA.md)
 * [Vietnamese](https://github.com/sqlmapproject/sqlmap/blob/master/doc/translations/README-vi-VN.md)
+
+
+## Authorized local testing checklist
+
+See [`doc/local-testing-guide.html`](doc/local-testing-guide.html) for a browser-readable checklist covering scope, lab isolation, stop conditions, and close-out. It does not launch sqlmap.
